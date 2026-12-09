@@ -3,8 +3,8 @@
 Projet de fin d'études de la formation Jedha Data Fullstack : Construire un pipeline de données alimentant un dashboard<br>
 
 ## Problématique
-Observation de la qualité de l'air sur l'espace franco-suisse : 
-Quels sont les effets de la météo sur la pollution de l’air dans les grandes villes ?<br>
+Observation de la qualité de l'air sur l'espace franco-suisse :<br> 
+Quels sont les effets de la météo sur la pollution de l'air dans les grandes villes ?<br>
 
 Pipeline de données automatisé (2013 → aujourd'hui, ~440 stations, 75 villes) qui croise chaque jour la pollution de l'air (NO₂, O₃) et la météo, alimente un dashboard Power BI et une API de prédiction.
 
@@ -51,7 +51,7 @@ Contient des informations modifiées du Copernicus Climate Change Service (2026)
 
 
 ## Pollution et santé publique 
-Recommandations pour les seuils de vigilance par l'OMS (WHO 2021 global air quality guidelines): 
+Recommandations pour les seuils de vigilance par l'OMS (WHO 2021 global air quality guidelines) : 
 - [Ozone O₃](https://www.eea.europa.eu/en/analysis/publications/air-quality-status-report-2026/ozone-o3) : 100 µg/m³ (maximum journalier de la moyenne glissante sur 8 h)
 - [Dioxyde d'azote NO₂](https://www.eea.europa.eu/en/analysis/publications/air-quality-status-report-2026/nitrogen-dioxide-no2) : 25 µg/m³ (moyenne sur 24 h)
 
@@ -64,9 +64,12 @@ Recommandations pour les seuils de vigilance par l'OMS (WHO 2021 global air qual
 </p>
 
 ## Résultats clés
-- **Ozone (O₃) : la météo décide.** La météo du jour explique à elle seule environ 74 % des variations ; le modèle complet atteint 86 % (erreur moyenne de 7,7 µg/m³).
+- **Ozone (O₃) : la météo décide.** La météo du jour explique à elle seule environ 74 % des variations ; le modèle complet atteint 86 % (erreur moyenne de 7,7 µg/m³ sur le maximum journalier sur 8 h).
 - **Dioxyde d'azote (NO₂) : l'activité humaine décide.** La météo seule n'explique presque rien ; avec la pollution de la veille, le modèle atteint 81 % (erreur moyenne de 3,5 µg/m³).
-- **Confinement d'avril 2020 :** malgré une météo défavorable, le NO₂ a baissé de 43 %, preuve du poids du trafic.
+- **Confinement (avril 2020) :** malgré une météo défavorable, le NO₂ a baissé de 43 % par rapport à la moyenne d'avril 2017–2019 (−45 % en France avec le confinement strict, −26 % en Suisse avec le semi-confinement), signe du poids du trafic.
+
+*Scores mesurés sur l'année 2025, que le modèle n'avait jamais vue à l'entraînement (XGBoost, entraîné sur 2013–2024).*
+
 
 ## API de prédiction
 L'API est en ligne : [air-meteo-api.onrender.com/docs](https://air-meteo-api.onrender.com/docs). Le premier appel peut prendre une minute, le temps que le service sorte de veille.
