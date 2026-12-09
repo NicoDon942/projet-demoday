@@ -125,7 +125,7 @@ table 'public meteo_journaliere'
 		mode: import
 		source =
 				let
-				  Source = PostgreSQL.Database("ep-holy-meadow-bhl3vrmg.c-10.eu-central-1.aws.neon.tech", "neondb"),
+				  Source = PostgreSQL.Database("ep-weathered-boat-bgtc026m.c-9.eu-central-1.aws.neon.tech", "neondb"),
 				  #"Navigation 1" = Source{[Schema = "public", Item = "meteo_journaliere"]}[Data]
 				in
 				  #"Navigation 1"
